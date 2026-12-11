@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Протидумскролінгу</string>
+    <string name="interruption_label">Свідома пауза</string>
+    <string name="notification_channel_name">Нагадування про паузу</string>
+    <string name="notification_channel_desc">Нагадування зробити свідому паузу після інтервалу використання</string>
+</resources>
+
